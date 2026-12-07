@@ -1,0 +1,27 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#080808;color:white;font-family:Arial,sans-serif;overflow-x:hidden}
+header{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:22px 8%;background:rgba(8,8,8,.92);border-bottom:1px solid #351010;backdrop-filter:blur(12px)}
+.logo{color:white;font-weight:900;font-size:22px;text-decoration:none;letter-spacing:2px}
+.logo span,h1 span,h2 span{color:#e32636}
+nav{display:flex;gap:30px}
+nav a{color:#ddd;text-decoration:none;transition:.3s}
+nav a:hover{color:#f22}
+.hero{min-height:85vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px;background:radial-gradient(ellipse at center,#351010 0%,#080808 65%)}
+.tag{color:#e32636;letter-spacing:4px;font-size:12px;margin-bottom:20px}
+h1{font-size:clamp(42px,8vw,90px);font-weight:900;line-height:1.05;margin-bottom:25px}
+.hero p:not(.tag){color:#aaa;margin-bottom:30px}
+.button,button{display:inline-block;background:#d7192d;color:white;border:none;padding:14px 28px;text-decoration:none;font-weight:bold;cursor:pointer;transition:.3s}
+.button:hover,button:hover{background:white;color:#d7192d;transform:translateY(-3px)}
+.section{padding:100px 8%;text-align:center;scroll-margin-top:90px}
+h2{font-size:42px;margin-bottom:45px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}
+.card{padding:35px 25px;background:linear-gradient(145deg,#171717,#0d0d0d);border:1px solid #351010;border-radius:8px;transition:.3s}
+.card:hover{border-color:#e32636;transform:translateY(-7px);box-shadow:0 10px 35px #e3263620}
+.card h3{color:#e32636;margin-bottom:18px}
+.card p{color:#aaa;margin-bottom:20px;overflow-wrap:anywhere}
+footer{padding:30px;text-align:center;color:#777;border-top:1px solid #351010;line-height:2}
+.lightning{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.streak{position:absolute;width:2px;height:130px;background:linear-gradient(transparent,#ff263b,transparent);opacity:0;filter:drop-shadow(0 0 8px #f22);animation:rise linear forwards}
+@keyframes rise{0%{transform:translateY(110vh) rotate(15deg);opacity:0}20%{opacity:.8}80%{opacity:.5}100%{transform:translateY(-150px) rotate(15deg);opacity:0}}
+@media(max-width:600px){header{padding:18px 5%;flex-direction:column;gap:15px}nav{gap:22px}.section{padding:75px 6%}}
